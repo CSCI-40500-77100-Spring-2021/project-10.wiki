@@ -12,3 +12,9 @@ Dwayne goes to work and overhears his colleagues talking positively about the ne
 Dwayne doesn’t normally take pictures of his food because he understands that there’s not too many people who care about what he's eating but with Meal Snap he finds that it is not a bother and that he is not bothering anyone at all. It is a quick and easy task that isn’t daunting. He believes he could also make some connections through this so he doesn’t see it as wasting his time.
 
 After thoroughly enjoying the food at Cipriani Club 55 Restaurant, he realizes that this app can become big. He had been on wall street for over a decade and had never heard of this restaurant from his colleagues. He had searched up restaurants near him and had seen it but the name of the restaurant never intrigued him. However, the pictures had drawn him to come here and the quick convenience of looking at the pictures did not tire him at all. Dwayne is interested in investing on Meal Snap and plans on emailing the company when he gets home. The convenience and pleasure he got from using the app was immense. 
+
+**User Stories**
+
+As a user, I want to be able to save time and use the app efficiently. 
+As a user, I want to be able to make connections through the app
+As a user, I want to be to see Restaurant pages near me
