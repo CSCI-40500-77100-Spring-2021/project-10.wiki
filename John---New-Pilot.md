@@ -12,3 +12,6 @@ Because he learned of his flight schedule 2 weeks prior, he has had time to plan
 John opens up Meal-Snap and starts searching for users that are based in Beijing, China. He then starts following each one and looks at the pictures and descriptions that they posted on which dish is the best as well as the comments associated with them. He searches for dishes and finds that there are a couple that he would love to try. He then clicks on the profiles of the users that posted the picture. He emails them in hopes of learning more about the food, the location, and hopefully a new friend in a foreign land.
 
 # User stories
+* As a user, I want to be able to connect with people all over the world.
+* As a user, I want to be able to like a picture I see.
+* As a user, I want to be able to find out which restaurants the foods are from.
